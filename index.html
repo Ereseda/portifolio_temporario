@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Eli Reseda | Desenvolvedor Web</title>
+    <meta name="description" content="Portfólio de Eli Reseda, desenvolvedor web focado em sistemas corporativos, PWA e aplicações escaláveis." />
+    <meta name="author" content="Eli Reseda" />
+
+    <meta property="og:title" content="Eli Reseda | Desenvolvedor Web" />
+    <meta property="og:description" content="Sistemas corporativos, PWA e aplicações escaláveis." />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container header-content">
+        <h1 class="logo">Eli Reseda</h1>
+
+        <nav class="nav">
+            <a href="#sobre">Sobre</a>
+            <a href="#experiencia">Experiência</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#contato">Contato</a>
+            <a href="https://github.com/Ereseda" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <!-- HERO -->
+    <section class="hero reveal">
+        <div class="container hero-content">
+
+            <div class="hero-text reveal">
+                <span class="hero-badge">
+                    Desenvolvedor Web • Sistemas Corporativos
+                </span>
+
+                <h2 class="hero-title">
+                    Transformando soluções corporativas
+                    em aplicações digitais eficientes
+                </h2>
+
+                <p class="hero-subtitle">
+                    Desenvolvimento de aplicações organizadas,
+                    escaláveis e preparadas para uso real dentro de empresas.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
+                    <a href="#contato" class="btn btn-secondary">Fale Comigo</a>
+                </div>
+            </div>
+
+            <div class="hero-mockup reveal">
+                <div class="mockup-window">
+                    <div class="mockup-header">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <div class="mockup-body">
+                        <div class="mockup-line"></div>
+                        <div class="mockup-line short"></div>
+                        <div class="mockup-card"></div>
+                        <div class="mockup-card"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section reveal">
+        <div class="container">
+            <h3 class="section-title reveal">Sobre Mim</h3>
+            <p class="section-text reveal">
+                Formado em Análise e Desenvolvimento de Sistemas e atuando como técnico em informática,
+                desenvolvo sistemas corporativos com foco em modelagem relacional,
+                controle por perfil e evolução estruturada por versões.
+            </p>
+        </div>
+    </section>
+
+    <!-- EXPERIÊNCIA -->
+    <section id="experiencia" class="section reveal">
+        <div class="container">
+            <h3 class="section-title reveal">Experiência Técnica</h3>
+
+            <div class="exp-grid">
+                <article class="exp-card reveal">
+                    <h4>Backend & Banco de Dados</h4>
+                    <ul>
+                        <li>Modelagem relacional</li>
+                        <li>Controle de permissões</li>
+                        <li>CRUD com regras de negócio</li>
+                        <li>Versionamento evolutivo</li>
+                    </ul>
+                </article>
+
+                <article class="exp-card reveal">
+                    <h4>Frontend & Interface</h4>
+                    <ul>
+                        <li>HTML semântico</li>
+                        <li>CSS moderno e responsivo</li>
+                        <li>JavaScript funcional</li>
+                        <li>Foco em UX</li>
+                    </ul>
+                </article>
+
+                <article class="exp-card reveal">
+                    <h4>Arquitetura & Processos</h4>
+                    <ul>
+                        <li>Planejamento antes do código</li>
+                        <li>Separação de responsabilidades</li>
+                        <li>Aplicações PWA</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos" class="section reveal">
+        <div class="container">
+            <h3 class="section-title reveal">Projetos</h3>
+
+            <div class="projects-grid">
+
+                <a href="https://controle-insulina-rho.vercel.app/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-card clickable-card reveal">
+                    <h4>Controle de Insulina (PWA)</h4>
+                    <p>
+                        Aplicação Web Progressiva para registro e acompanhamento
+                        diário de glicemia, com gráfico interativo, histórico completo,
+                        exportação em PDF e funcionamento offline.
+                    </p>
+                </a>
+
+                <a href="https://smart-wallet-gamma-swart.vercel.app/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-card clickable-card reveal">
+                    <h4>Carteira Digital</h4>
+                    <p>Aplicação para organização financeira pessoal.</p>
+                </a>
+
+                <a href="https://smartlist-seven.vercel.app/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-card clickable-card reveal">
+                    <h4>Sistema de Lista</h4>
+                    <p>Aplicação CRUD para organização de dados.</p>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section reveal">
+        <div class="container">
+            <h3 class="section-title reveal center-title">Contato</h3>
+
+            <div class="contact-wrapper reveal">
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="nome" placeholder="Seu nome" required>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Seu e-mail" required>
+                    </div>
+
+                    <div class="form-group">
+                        <textarea id="mensagem" rows="6" placeholder="Sua mensagem..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary full-btn">
+                        Enviar Mensagem
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-content">
+        <div class="footer-brand">
+            <h4>Eli Reseda</h4>
+            <p>Desenvolvedor Web • Sistemas Corporativos</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="#sobre">Sobre</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#contato">Contato</a>
+        </div>
+
+        <div class="footer-social">
+            <a href="https://github.com/Ereseda" target="_blank" rel="noopener noreferrer">
+                GitHub
+            </a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© <span id="year"></span> Eli Reseda. Todos os direitos reservados.</p>
+    </div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    /* ===== SCROLL REVEAL ===== */
+    const reveals = document.querySelectorAll('.reveal');
+
+    function revealOnScroll() {
+        const windowHeight = window.innerHeight;
+        reveals.forEach(element => {
+            const elementTop = element.getBoundingClientRect().top;
+            if (elementTop < windowHeight - 120) {
+                element.classList.add('active');
+            }
+        });
+    }
+
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll();
+
+
+    /* ===== HEADER DINÂMICO ===== */
+    const header = document.querySelector(".header");
+    window.addEventListener("scroll", function() {
+        if (window.scrollY > 80) {
+            header.classList.add("scrolled");
+        } else {
+            header.classList.remove("scrolled");
+        }
+    });
+
+
+    /* ===== ANO AUTOMÁTICO ===== */
+    const yearElement = document.getElementById("year");
+    if (yearElement) {
+        yearElement.textContent = new Date().getFullYear();
+    }
+
+
+    /* ===== WHATSAPP FORM ===== */
+    const form = document.getElementById("contact-form");
+
+    if (form) {
+        form.addEventListener("submit", function(e) {
+            e.preventDefault();
+
+            const nome = document.getElementById("nome").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const mensagem = document.getElementById("mensagem").value.trim();
+
+            if (!nome || !email || !mensagem) {
+                alert("Preencha todos os campos antes de enviar.");
+                return;
+            }
+
+            const numero = "5512992527180"; // seu número
+
+            const mensagemWhats = encodeURIComponent(
+`Olá Eli,
+
+Nome: ${nome}
+Email: ${email}
+
+Mensagem:
+${mensagem}`
+            );
+
+            window.open(
+                `https://wa.me/${numero}?text=${mensagemWhats}`,
+                "_blank"
+            );
+
+            form.reset();
+        });
+    }
+
+});
+</script>
+
+
+</body>
+</html>
